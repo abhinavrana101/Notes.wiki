@@ -2,7 +2,6 @@
 
 Welcome to the Notes wiki!
 
-![](https://github.com/abhinavrana101/Notes/blob/main/Untitled%20Diagram.drawio.svg)
 
 
 Click here to edit this
